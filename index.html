@@ -1,0 +1,112 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>HesaplaKolay • 50 ücretsiz hesaplama aracı</title><meta name="description" content="Yüzde, indirim, KDV, yakıt, yaş ve alan hesaplama dahil 50 ücretsiz araç. Üyelik gerekmez."><style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7fb;color:#192444;font:16px system-ui}main,header,footer{width:min(1100px,92%);margin:auto}header,nav,article,a{display:flex;align-items:center;gap:12px}header{height:82px;justify-content:space-between}a{color:inherit;text-decoration:none;font-weight:700}header a{font-size:22px;letter-spacing:-1px}i{font: bold 22px system-ui;background:var(--bg,#573bea);color:var(--ink,white);border-radius:14px;display:grid;place-items:center;width:46px;height:46px;flex:none}small,footer,p{color:#596683}section{background:#182350;color:white;padding:44px 5%;border-radius:26px;position:relative;overflow:hidden}section:after{content:'÷   ×\A+   =';white-space:pre;position:absolute;font:bold 76px/1.2 monospace;right:9%;top:12%;transform:rotate(12deg);color:#b8ffdc;background:#5344d9;padding:6px 25px;border-radius:32px;box-shadow:12px 12px #36358e}h1{font-size:clamp(30px,4vw,46px);letter-spacing:-1.6px;margin:8px 0 24px}strong{font-size:13px;letter-spacing:2px;color:#9cf5d2}input,button{font:inherit;border-radius:12px;padding:14px;border:1px solid #dce1ed;color:inherit;background:white}input{width:100%;color:#182350}section input{max-width:58%;padding:18px}nav{flex-wrap:wrap;margin:24px 0;gap:8px}button{cursor:pointer;font-weight:600;font-size:14px;padding:11px 16px}button:hover,a:hover{color:#5336db}button.active{background:#5439da;color:white;border-color:transparent}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:14px}article,dialog{background:white;border:1px solid #e2e5ef;padding:20px;border-radius:18px}article a{flex:1}article:hover{border-color:#9080eb}article button{border:0;padding:5px;font-size:24px;color:#75809b}article button.on{color:#ce7600}dialog{width:min(440px,94%);padding:28px;color:inherit}dialog::backdrop{background:#10183a99}label{display:block;font-weight:600;font-size:14px;margin:14px 0}label input{margin-top:6px;font-size:17px}output{display:block;background:#eeebff;color:#412cb7;padding:18px;font-size:24px;font-weight:bold;border-radius:12px;overflow-wrap:anywhere;margin:18px 0}footer{padding:40px 0;font-size:14px}h2{font-size:21px}@media(max-width:800px){section:after,header small{display:none}section input{max-width:100%}section{padding:28px 6%}button{padding:10px}article{padding:14px}}
+</style><header><a href="./index.html"><i>±</i>HesaplaKolay</a><small>50 araç · 5 kategori</small><button id="fav">☆ Favorilerim</button></header><main><section><strong>ÜCRETSİZ HESAPLAMA ARAÇLARI</strong><h1>Ne hesaplamak istersin?</h1><input type="search" id="q" aria-label="Araç ara" placeholder="Araç ara…  Örn. yüzde, yakıt, yaş"></section><nav></nav><h2 id="heading">Tüm araçlar</h2><div id="grid"><a href="#1">Yüzde</a><a href="#2">İndirim</a><a href="#3">KDV ekleme</a><a href="#4">KDV çıkarma</a><a href="#5">Zamlı fiyat</a><a href="#6">Kâr marjı</a><a href="#7">E-ticaret kârı</a><a href="#8">Taksit paylaşımı</a><a href="#9">Birim fiyat</a><a href="#10">Birikim süresi</a><a href="#11">Yakıt maliyeti</a><a href="#12">Yakıt tüketimi</a><a href="#13">Yolculuk süresi</a><a href="#14">Ortalama hız</a><a href="#15">Hesap paylaşımı</a><a href="#16">Elektrik tüketimi</a><a href="#17">Boya ihtiyacı</a><a href="#18">Fayans adedi</a><a href="#19">Tarif ölçekleme</a><a href="#20">Okuma süresi</a><a href="#21">Metrekare</a><a href="#22">Dikdörtgen çevresi</a><a href="#23">Daire alanı</a><a href="#24">Çember uzunluğu</a><a href="#25">Üçgen alanı</a><a href="#26">Hipotenüs</a><a href="#27">Kutu hacmi</a><a href="#28">Silindir hacmi</a><a href="#29">Küre hacmi</a><a href="#30">Yamuk alanı</a><a href="#31">Yaş</a><a href="#32">Tarih farkı</a><a href="#33">Gün ekleme</a><a href="#34">Haftanın günü</a><a href="#35">Yılın günü</a><a href="#36">Çalışma süresi</a><a href="#37">Haftalık mesai süresi</a><a href="#38">Video izleme süresi</a><a href="#39">İndirme süresi</a><a href="#40">Koşu temposu</a><a href="#41">Yüzde değişim</a><a href="#42">Yüzde oranı</a><a href="#43">Aritmetik ortalama</a><a href="#44">Ağırlıklı not</a><a href="#45">Karekök</a><a href="#46">Üslü sayı</a><a href="#47">Santigrat → Fahrenheit</a><a href="#48">Mil → kilometre</a><a href="#49">İnç → santimetre</a><a href="#50">Kilogram → libre</a></div></main><footer>Hesaplamalar cihazında yapılır. Favoriler bu tarayıcıda saklanır. Örnek fiyat ve oranları kendi değerlerinle değiştir. Sonuçlar yuvarlanabilir.</footer><dialog aria-labelledby="title"><button style="float:right" aria-label="Kapat" id="closeBtn">✕</button><h2 id="title"></h2><p id="desc"></p><form></form><output aria-live="polite"></output><button id="reset">Örneğe dön</button> <button class="active" id="copy">Sonucu kopyala</button></dialog><script>const tools=[["Yüzde","Sayı=250,Oran (%)=20","Sayı × oran ÷ 100",(a,b,c,d)=>a*b/100,''],
+["İndirim","Etiket fiyatı=800,İndirim (%)=25!","İndirim sonrası fiyat",(a,b,c,d)=>a*(1-b/100),'TL'],
+["KDV ekleme","Vergisiz fiyat=500,KDV (%)=20","Vergisiz fiyat × (1 + oran/100)",(a,b,c,d)=>a*(1+b/100),'TL'],
+["KDV çıkarma","Vergili fiyat=600,KDV (%)=20","Vergili fiyat ÷ (1 + oran/100)",(a,b,c,d)=>a/(1+b/100),'TL'],
+["Zamlı fiyat","Fiyat=400,Zam (%)=15","Fiyat + zam tutarı",(a,b,c,d)=>a*(1+b/100),'TL'],
+["Kâr marjı","Satış=500+,Maliyet=350","Kâr ÷ satış × 100",(a,b,c,d)=>(a-b)/a*100,'%'],
+["E-ticaret kârı","Satış=800,Maliyet=450,Kargo=65,Komisyon (%)=12!","Satıştan maliyet, kargo ve komisyon düşülür. Diğer giderler hariçtir.",(a,b,c,d)=>a-b-c-a*d/100,'TL'],
+["Taksit paylaşımı","Toplam=1200,Taksit sayısı=6#","Faizsiz eşit taksit tutarı",(a,b,c,d)=>a/b,'TL'],
+["Birim fiyat","Toplam fiyat=150,Miktar=3+","Fiyat ÷ miktar",(a,b,c,d)=>a/b,'TL'],
+["Birikim süresi","Hedef=10000,Mevcut=2000,Aylık katkı=1000+","Kalan tutar aylık katkıya bölünüp yukarı yuvarlanır.",(a,b,c,d)=>Math.max(0,Math.ceil((a-b)/c)),'ay'],
+["Yakıt maliyeti","Mesafe (km)=300,Tüketim (L/100 km)=7,Litre fiyatı=45","Mesafe × tüketim × litre fiyatı ÷ 100",(a,b,c,d)=>a*b*c/100,'TL'],
+["Yakıt tüketimi","Yakıt (L)=35,Yol (km)=500+","100 kilometrede harcanan yakıt",(a,b,c,d)=>100*a/b,'L/100 km'],
+["Yolculuk süresi","Yol (km)=180,Hız (km/sa)=90+","Sabit hızla, mola hariç",(a,b,c,d)=>60*a/b,'dk'],
+["Ortalama hız","Yol (km)=150,Süre (dk)=120+","Yol ÷ saat cinsinden süre",(a,b,c,d)=>60*a/b,'km/sa'],
+["Hesap paylaşımı","Hesap=900,Kişi sayısı=3#,Bahşiş (%)=10","Bahşiş dahil kişi başı tutar",(a,b,c,d)=>a*(1+c/100)/b,'TL'],
+["Elektrik tüketimi","Güç (W)=1000,Günlük saat=2,Gün sayısı=30#","Güç × toplam saat ÷ 1000",(a,b,c,d)=>a*b*c/1000,'kWh'],
+["Boya ihtiyacı","Alan (m²)=60,Kat sayısı=2#,Kaplama (m²/L)=10+","Alan × kat sayısı ÷ kaplama",(a,b,c,d)=>a*b/c,'L'],
+["Fayans adedi","Alan (m²)=12,En (cm)=30+,Boy (cm)=30+,Fire (%)=10","Fire dahil tam fayans sayısı",(a,b,c,d)=>Math.ceil(a*(100+d)*100/(b*c)-1e-10),'adet'],
+["Tarif ölçekleme","Malzeme (g)=200,Mevcut porsiyon=4+,Yeni porsiyon=6+","Malzeme × yeni porsiyon ÷ mevcut porsiyon",(a,b,c,d)=>a*c/b,'g'],
+["Okuma süresi","Kelime sayısı=1200#,Dakikada kelime=200+","Kelime sayısı ÷ okuma hızı",(a,b,c,d)=>a/b,'dk'],
+["Metrekare","En (m)=4,Boy (m)=5","Dikdörtgen alanı = en × boy",(a,b,c,d)=>a*b,'m²'],
+["Dikdörtgen çevresi","En (m)=4,Boy (m)=5","İki kısa ve iki uzun kenarın toplamı",(a,b,c,d)=>2*(a+b),'m'],
+["Daire alanı","Yarıçap (m)=3","π × yarıçap²",(a,b,c,d)=>Math.PI*a*a,'m²'],
+["Çember uzunluğu","Yarıçap (m)=3","2 × π × yarıçap",(a,b,c,d)=>2*Math.PI*a,'m'],
+["Üçgen alanı","Taban (m)=6,Yükseklik (m)=4","Taban × yükseklik ÷ 2",(a,b,c,d)=>a*b/2,'m²'],
+["Hipotenüs","Dik kenar A=3,Dik kenar B=4","Dik kenarların kareleri toplamının karekökü",(a,b,c,d)=>Math.hypot(a,b),'birim'],
+["Kutu hacmi","En (cm)=20,Boy (cm)=30,Yükseklik (cm)=10","En × boy × yükseklik ÷ 1000",(a,b,c,d)=>a*b*c/1000,'L'],
+["Silindir hacmi","Yarıçap (cm)=10,Yükseklik (cm)=20","π × yarıçap² × yükseklik ÷ 1000",(a,b,c,d)=>Math.PI*a*a*b/1000,'L'],
+["Küre hacmi","Yarıçap (cm)=10","4 × π × yarıçap³ ÷ 3",(a,b,c,d)=>4*Math.PI*a**3/3,'cm³'],
+["Yamuk alanı","Alt taban (m)=8,Üst taban (m)=4,Yükseklik (m)=3","Tabanların ortalaması × yükseklik",(a,b,c,d)=>(a+b)*c/2,'m²'],
+["Yaş","Doğum tarihi=2000-01-01,Tarih=today","Seçilen tarihte tamamlanan yaş",(a,b,c,d)=>age(a,b),'yaş'],
+["Tarih farkı","Başlangıç=2026-01-01,Bitiş=2026-02-01","İki tarih arasındaki mutlak gün farkı",(a,b,c,d)=>Math.abs(b-a)/86400000,'gün'],
+["Gün ekleme","Başlangıç=today,Gün=30#","Başlangıçtan belirtilen gün kadar sonrası",(a,b,c,d)=>new Date(+a+b*86400000).toLocaleDateString('tr-TR',{timeZone:'UTC'}),''],
+["Haftanın günü","Tarih=today","Seçilen tarihin takvimdeki günü",(a,b,c,d)=>a.toLocaleDateString('tr-TR',{weekday:'long',timeZone:'UTC'}),''],
+["Yılın günü","Tarih=today","1 Ocak birinci gün sayılır.",(a,b,c,d)=>1+(a-Date.UTC(a.getUTCFullYear(),0,1))/86400000,'. gün'],
+["Çalışma süresi","Giriş=09:00,Çıkış=18:00,Mola (dk)=60","Gece yarısını aşan vardiyalar dahil net dakika",(a,b,c,d)=>((b-a+1440)%1440)-c,'dk'],
+["Haftalık mesai süresi","Günlük saat=8,Çalışılan gün=5#","Günlük süre × gün sayısı",(a,b,c,d)=>a*b,'saat'],
+["Video izleme süresi","Video (dk)=90,Oynatma hızı=1.5+","Normal süre ÷ hız çarpanı",(a,b,c,d)=>a/b,'dk'],
+["İndirme süresi","Dosya (GB)=3,Hız (Mbps)=100+","Ondalık GB ile teorik süre, bağlantı kayıpları hariç",(a,b,c,d)=>a*8000/b,'sn'],
+["Koşu temposu","Süre (dk)=30,Mesafe (km)=5+","Bir kilometre için geçen saniye",(a,b,c,d)=>60*a/b,'sn/km'],
+["Yüzde değişim","İlk değer=80+,Son değer=100","Fark ÷ ilk değer × 100",(a,b,c,d)=>(b-a)*100/a,'%'],
+["Yüzde oranı","Parça=30,Bütün=120+","Parça ÷ bütün × 100",(a,b,c,d)=>a/b*100,'%'],
+["Aritmetik ortalama","A=10~,B=20~,C=30~","Üç sayının toplamı ÷ 3",(a,b,c,d)=>(a+b+c)/3,''],
+["Ağırlıklı not","Vize=70!,Final=90!,Vize ağırlığı (%)=40!","Kalan ağırlık finale verilir.",(a,b,c,d)=>(a*c+b*(100-c))/100,'puan'],
+["Karekök","Sayı=144","Karesi verilen sayıya eşit olan negatif olmayan değer",(a,b,c,d)=>Math.sqrt(a),''],
+["Üslü sayı","Taban=2~,Üs=8~","Tabanın belirtilen kuvveti",(a,b,c,d)=>a**b,''],
+["Santigrat → Fahrenheit","Sıcaklık (°C)=25~","°C × 1,8 + 32",(a,b,c,d)=>a*1.8+32,'°F'],
+["Mil → kilometre","Mil=10","Mil × 1,609344",(a,b,c,d)=>a*1.609344,'km'],
+["İnç → santimetre","İnç=15.6","İnç × 2,54",(a,b,c,d)=>a*2.54,'cm'],
+["Kilogram → libre","Kütle (kg)=10","Kilogram ÷ 0,45359237",(a,b,c,d)=>a/0.45359237,'lb']]
+
+function age(a,b){return b<a?NaN:b.getUTCFullYear()-a.getUTCFullYear()-Number(b.toISOString().slice(5,10)<a.toISOString().slice(5,10))}
+function read(v,s){
+if((s=='today'||s.includes('-')))return new Date(v+'T00:00:00Z')
+if(s.includes(':'))return v?+v.slice(0,2)*60+Number(v.slice(3)):NaN
+v=v.trim().replace(',','.')
+if(!/^-?(\d+\.?\d*|\.\d+)$/.test(v))return NaN
+let x=Number(v),k=s.slice(-1)
+if(k!='~'&&x<0||k=='+'&&x<=0||k=='!'&&x>100||k=='#'&&(!Number.isSafeInteger(x)||x<1))return NaN
+return x
+}
+function calc(i,v){
+let [a,b,c]=v
+if(i==15&&c<1)return NaN; if(v.some(x=>!Number.isFinite(+x))||i==15&&b>24||i==35&&((b-a+1440)%1440)<c||i==36&&(a>24||b>7)||i==33&&a.getUTCFullYear()<1||i==45&&!a&&!b)return NaN
+return tools[i][3](...v)
+}
+const $=s=>document.querySelector(s),q=$('#q'),grid=$('#grid'),dlg=$('dialog'),form=$('form'),out=$('output'),copy=$('#copy')
+let cats=['Tümü','Alışveriş','Günlük yaşam','Geometri','Zaman','Matematik ve birimler'],cat=0,favs=[]
+try{favs=JSON.parse(localStorage.hk||'[]')}catch{}
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('ı','i')
+function draw(){
+$('nav').innerHTML=cats.map((c,i)=>'<button class="'+(cat==i?'active':'')+'">'+c+'</button>').join('')
+$('nav').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{cat=i;q.value='';draw()})
+$('#fav').className=cat==-1?'active':''
+grid.innerHTML=''
+tools.forEach(([n,f],i)=>{
+let g=Math.floor(i/10),star=favs.includes(i)
+if((cat==-1?!star:cat&&cat!=g+1)||!norm(n+' '+f).includes(norm(q.value.trim())))return
+let el=document.createElement('article')
+el.innerHTML='<a href="#'+(i+1)+'"><i style="--bg:'+['#eeebff','#dcf7ef','#ffefdb','#e5efff','#ffe6ef'][g]+';--ink:'+['#623adc','#00745c','#a35200','#2856be','#ae275b'][g]+'">'+['%','₺','+','−','↗','%','₺','÷','₺','◷','₺','L','◷','↗','÷','ϟ','L','▦','×','◷','㎡','▭','●','○','△','⊿','□','π','◉','⏢','◷','↔','+','▦','#','◷','×','▷','↓','◷','%','%','Σ','≈','√','xⁿ','°','↔','↔','kg'][i]+'</i>'+n+'</a><button aria-label="'+n+' favori" aria-pressed="'+star+'" class="'+(star?'on':'')+'">'+(star?'★':'☆')+'</button>'
+el.lastChild.onclick=()=>{favs=star?favs.filter(j=>j!=i):[...favs,i];try{localStorage.hk=JSON.stringify(favs)}catch{}draw()}
+grid.append(el)
+})
+$('#heading').textContent=(q.value?'Arama sonuçları':cat==-1?'Favorilerim':cat?cats[cat]:'Tüm araçlar')+' · '+grid.childElementCount
+if(!grid.children.length)grid.textContent=cat==-1&&!q.value?'Araçları yıldız simgesiyle favorilerine ekle.':'Eşleşme bulunamadı. Başka bir kelime dene.'
+}
+q.oninput=draw
+$('#fav').onclick=()=>{cat=cat==-1?0:-1;q.value='';draw()}
+function openTool(){
+let i=Number(location.hash.slice(1))-1
+if(!tools[i]){dlg.close();return}
+let [n,f,h,fn,u]=tools[i],fields=f.split(',').map(s=>s.split('='))
+$('#title').textContent=n
+$('#desc').textContent=h
+form.innerHTML=fields.map(([l,s])=>'<label>'+l+'<input type="'+((s=='today'||s.includes('-'))?'date':s.includes(':')?'time':'text')+'" inputmode="decimal" value="'+(s=='today'?new Date().toLocaleDateString('sv-SE'):s.replace(/[!+#~]/g,'').replace('.',','))+'"></label>').join('')
+function run(){
+let v=fields.map(([,s],j)=>read(form.elements[j].value,s)),x=calc(i,v)
+let bad=typeof x=='string'?x=='Invalid Date':!Number.isFinite(x)
+out.textContent=bad?'Değerleri kontrol et.':(typeof x=='string'?x:x.toLocaleString('tr-TR',{maximumFractionDigits:u=='TL'?2:6}))+' '+u
+copy.disabled=bad;copy.textContent='Sonucu kopyala'
+}
+form.oninput=run;form.onsubmit=e=>e.preventDefault()
+$('#reset').onclick=()=>{form.reset();run()}
+copy.onclick=async()=>{try{await navigator.clipboard.writeText(out.textContent);copy.textContent='Kopyalandı'}catch{copy.textContent='Sonucu seçip kopyala'}}
+run();if(!dlg.open)dlg.showModal()
+}
+$('#closeBtn').onclick=()=>dlg.close()
+dlg.onclose=()=>{if(location.hash)location.hash=''}
+window.onhashchange=openTool;draw();openTool()
+</script></html>
